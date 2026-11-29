@@ -90,7 +90,7 @@ let productos = [
         marca: "K78",
         categoria: "microfibras",
         precio: 4800,
-        disponibles: 2,
+        disponibles: 0,
         imagen: "pañosecado3.jpeg.jpeg",
         descripcion: "Pack de 3 Paños para limpiar superficies, retirar productos y dar terminaciones.",
         uso: "Limpieza de interiores, ceras y detalles.",
