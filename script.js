@@ -42,7 +42,7 @@ let productos = [
         marca: "K78",
         categoria: "interior",
         precio: 12200,
-        disponibles: 2,
+        disponibles: 1,
         imagen: "cilicona.jpeg.jpeg",
         descripcion: " Producto para acondicionar plásticos interiores, mejorar su aspecto y aportar brillo y fragancia Fragancias disponibles: Cítrico, Pino, Lavanda, Vainilla, New Car y Acqua.",
         uso: "Protección y brillo de plásticos interiores.",
