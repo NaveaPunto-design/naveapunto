@@ -174,18 +174,7 @@ let productos = [
         aplicacion: "Combinar todos los artículos del kit según los requerimientos de lavado, interior y protección."
     },
     // NUEVOS INGRESOS K78
-    {
-        id: 15,
-        nombre: "K78 Limpia Tapizados – Espuma Limpiadora (400 cc)",
-        marca: "K78",
-        categoria: "limpieza",
-        precio: 0,
-        disponibles: 1,
-        imagen: "limpiaTapizados.jpeg.jpeg",
-        descripcion: "Limpiador en aerosol con espuma activa diseñado para remover suciedad y manchas de asientos y alfombras sin dejar aureolas.",
-        uso: "Limpieza instantánea de tapizados de tela, alfombras y paneles tapizados.",
-        aplicacion: "Agitar bien, aplicar la espuma sobre la zona a tratar, frotar suavemente y retirar el excedente con microfibra limpia."
-    },
+    
     {
         id: 16,
         nombre: "K78 Microfiber Applicator Pad – Pack x2",
