@@ -1,3 +1,4 @@
+
 // LISTA DE PRODUCTOS Y COMBOS CON SUS FOTOS OFICIALES
 let productos = [
     {
@@ -9,7 +10,7 @@ let productos = [
         disponibles: 0,
         imagen: "phneutro.jpeg.jpeg",
         descripcion: "Shampoo con PH neutro que limpia sin dañar tratamientos previos ni ceras.",
-        uso: " Shampoo de pH neutro para limpiar la pintura y la carrocería del auto.",
+        uso: "Shampoo de pH neutro para limpiar la pintura y la carrocería del auto.",
         aplicacion: "Diluir en agua, lavar con esponja y enjuagar."
     },
     {
@@ -19,9 +20,9 @@ let productos = [
         categoria: "aromatizantes",
         precio: 3700,
         disponibles: 1,
-        imagen: " perfumeindivudual.jpeg.jpeg",
+        imagen: "perfumeindivudual.jpeg.jpeg",
         descripcion: "Aromatizante ambiental de alta duración. Fragancias disponibles: Cítrico, Pino, Lavanda, Vainilla, New Car y Acqua.",
-        uso: " Aromatizante en gel para perfumar el interior del vehículo.",
+        uso: "Aromatizante en gel para perfumar el interior del vehículo.",
         aplicacion: "Abrir según las instrucciones del envase y colgar en el interior del auto."
     },
     {
@@ -44,7 +45,7 @@ let productos = [
         precio: 12200,
         disponibles: 1,
         imagen: "cilicona.jpeg.jpeg",
-        descripcion: " Producto para acondicionar plásticos interiores, mejorar su aspecto y aportar brillo y fragancia Fragancias disponibles: Cítrico, Pino, Lavanda, Vainilla, New Car y Acqua.",
+        descripcion: "Producto para acondicionar plásticos interiores, mejorar su aspecto y aportar brillo y fragancia. Fragancias disponibles: Cítrico, Pino, Lavanda, Vainilla, New Car y Acqua.",
         uso: "Protección y brillo de plásticos interiores.",
         aplicacion: "Aplicar una pequeña cantidad con un paño o pad sobre la superficie limpia."
     },
@@ -68,7 +69,7 @@ let productos = [
         precio: 6000,
         disponibles: 5,
         imagen: "esponjamicrofibraindividual.jpeg.jpeg",
-        descripcion: "Esponja de microfibra  de doble acción para un lavado seguro sin rayas.",
+        descripcion: "Esponja de microfibra de doble acción para un lavado seguro sin rayas.",
         uso: "Lavado general y remoción de suciedad.",
         aplicacion: "Humedecer con agua y shampoo automotor y limpiar sin frotar con fuerza."
     },
@@ -104,7 +105,7 @@ let productos = [
         precio: 2500,
         disponibles: 3,
         imagen: "esponjainidivual.jpeg.jpeg",
-        descripcion: "Pack x2 de paños absorbente para secar el vehículo después del lavado y evitar marcas.",
+        descripcion: "Pack x2 de paños absorbentes para secar el vehículo después del lavado y evitar marcas.",
         uso: "Aplicación uniforme de ceras y acondicionadores.",
         aplicacion: "Pasar suavemente sobre la carrocería después del enjuague."
     },
@@ -172,6 +173,93 @@ let productos = [
         descripcion: "Incluye los 10 productos completos de la línea.",
         uso: "Mantenimiento profesional absoluto y cuidado integral de todo el vehículo de punta a punta.",
         aplicacion: "Combinar todos los artículos del kit según los requerimientos de lavado, interior y protección."
+    },
+    // NUEVOS INGRESOS K78
+    {
+        id: 15,
+        nombre: "K78 Limpia Tapizados – Espuma Limpiadora (400 cc)",
+        marca: "K78",
+        categoria: "limpieza",
+        precio: 0,
+        disponibles: 1,
+        imagen: "limpiaTapizados.jpeg.jpeg",
+        descripcion: "Limpiador en aerosol con espuma activa diseñado para remover suciedad y manchas de asientos y alfombras sin dejar aureolas.",
+        uso: "Limpieza instantánea de tapizados de tela, alfombras y paneles tapizados.",
+        aplicacion: "Agitar bien, aplicar la espuma sobre la zona a tratar, frotar suavemente y retirar el excedente con microfibra limpia."
+    },
+    {
+        id: 16,
+        nombre: "K78 Microfiber Applicator Pad – Pack x2",
+        marca: "K78",
+        categoria: "accesorios",
+        precio: 0,
+        disponibles: 1,
+        imagen: "LIMPIAtapizadosPADx2.jpeg.jpeg",
+        descripcion: "Pack de 2 aplicadores de microfibra extra suave con núcleo de espuma para distribuir productos de manera uniforme y controlada.",
+        uso: "Aplicación segura de ceras, pulidores y acondicionadores sin rayar.",
+        aplicacion: "Colocar una pequeña cantidad de producto sobre el pad y esparcir en pasadas suaves y parejas."
+    },
+    {
+        id: 17,
+        nombre: "K78 Interior Cleaner – Limpiador de Interiores (600 ml)",
+        marca: "K78",
+        categoria: "interior",
+        precio: 0,
+        disponibles: 1,
+        imagen: "LimpiadorInteriores.jpeg.jpeg",
+        descripcion: "Limpiador líquido de pH neutro listo para usar en tableros, paneles, vidrios y superficies interiores sin dejar residuos.",
+        uso: "Limpieza instantánea y mantenimiento del habitáculo del vehículo.",
+        aplicacion: "Pulverizar sobre la superficie o un paño de microfibra limpio, repasar y secar con otro paño seco."
+    },
+    {
+        id: 18,
+        nombre: "K78 Wet Tire Shine – Silicona Brillo para Neumáticos (250 ml)",
+        marca: "K78",
+        categoria: "proteccion",
+        precio: 0,
+        disponibles: 1,
+        imagen: "SiliconaNEUMATICOS.jpeg.jpeg",
+        descripcion: "Acondicionador a base de silicona para neumáticos y molduras que realza el color negro con efecto mojado y protección resistente al agua.",
+        uso: "Brillo húmedo y protección duradera para cubiertas y molduras exteriores.",
+        aplicacion: "Aplicar sobre el neumático limpio y seco con aplicador, distribuir parejo y dejar secar."
+    },
+    {
+        id: 19,
+        nombre: "K78 Detailing BLUE – Aromatizante Ambiental Spray",
+        marca: "K78",
+        categoria: "aromatizantes",
+        precio: 0,
+        disponibles: 1,
+        imagen: "AROMATIZANTE AMBIENTAL SPRAY.jpeg.jpeg",
+        descripcion: "Aromatizante líquido con pulverizador para el interior del auto. Fragancias disponibles: Blue, Black, Boss, Cristóbal, Limón, One Billion, Phantom, Sauvage, Car 212, Etiqueta, Invicto, Patio, Vainilla y Cony.",
+        uso: "Perfumado duradero para tapizados, alfombras y techo del vehículo.",
+        aplicacion: "Pulverizar 2 o 3 disparos sobre alfombras de tela o debajo de los asientos."
+    },
+    {
+        id: 20,
+        nombre: "Combo Interior K78",
+        marca: "K78",
+        categoria: "interior",
+        precio: 0,
+        disponibles: 1,
+        imagen: "COMBO INTERIOR.jpeg.jpeg",
+        esCombo: true,
+        descripcion: "Interior Cleaner 600 ml + Silicona Acqua 600 ml + Aromatizante Spray + Pack x2 Foam Applicator 4-1/2\".",
+        uso: "Kit completo para limpieza, brillo satinado y perfumado integral del interior del auto.",
+        aplicacion: "Limpiar tableros con Interior Cleaner, aplicar Silicona Acqua con los pads incluidos y perfumar con el spray."
+    },
+    {
+        id: 21,
+        nombre: "Combo Brillo y Protección K78",
+        marca: "K78",
+        categoria: "proteccion",
+        precio: 0,
+        disponibles: 1,
+        imagen: "combobrillo y protec.jpeg.jpeg",
+        esCombo: true,
+        descripcion: "Car Wax Cera Auto 600 ml + Wet Tire Shine 250 ml + Pack x2 Microfiber Applicator Pad + Pack x3 Paños de Microfibra Multiuso.",
+        uso: "Kit exterior completo para lograr brillo profundo con cera carnauba, protección UV y cubiertas efecto mojado.",
+        aplicacion: "Aplicar Car Wax con los pads, lustrar con los paños de microfibra y finalizar con Wet Tire Shine en los neumáticos."
     }
 ];
 
@@ -327,7 +415,6 @@ function abrirDetallesProducto(id) {
 
 function cerrarModal() {
     modalProducto.classList.remove("abierto");
-    // Si se cierra manualmente, damos un paso atrás en el historial del navegador si corresponde
     if (window.history.state && window.history.state.modalAbierto) {
         history.back();
     }
@@ -516,3 +603,8 @@ actualizarCarrito();
 if (typeof AOS !== "undefined") {
     AOS.init({ duration: 800, once: true });
 }
+```[cite: 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+
+### Dos detalles rápidos para revisar cuando lo pegues
+* **Nombres de imagen:** en los ítems `15` a `21` puse los nombres originales sin el `_2` (`limpiaTapizados.jpeg.jpeg`, `LIMPIAtapizadosPADx2.jpeg.jpeg`, `LimpiadorInteriores.jpeg.jpeg`, `SiliconaNEUMATICOS.jpeg.jpeg`, `AROMATIZANTE AMBIENTAL SPRAY.jpeg.jpeg`, `COMBO INTERIOR.jpeg.jpeg`, `combobrillo y protec.jpeg.jpeg`). Si en tu carpeta quedaron guardadas como `.jpeg_2.jpeg`, ajustá ese nombre en `imagen:` para que carguen bien en GitHub[cite: 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14].
+* **Precios y stock:** cuando definas los valores y cantidades reales de cada uno, cambiás `precio: 0` y `disponibles: 1` por los números finales y ya queda listo para vender[cite: 15].
