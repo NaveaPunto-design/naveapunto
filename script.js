@@ -177,7 +177,7 @@ let productos = [
     
     {
         id: 17,
-        nombre: "K78 Interior Cleaner – Limpiador de Interiores (600 ml)",
+        nombre: "Interior Cleaner – Limpiador de Interiores (600 ml)",
         marca: "K78",
         categoria: "interior",
         precio: 0,
@@ -189,7 +189,7 @@ let productos = [
     },
     {
         id: 18,
-        nombre: "K78 Wet Tire Shine – Silicona Brillo para Neumáticos (250 ml)",
+        nombre: " Wet Tire Shine – Silicona Brillo para Neumáticos (250 ml)",
         marca: "K78",
         categoria: "proteccion",
         precio: 0,
@@ -201,7 +201,7 @@ let productos = [
     },
     {
         id: 19,
-        nombre: "K78 Detailing BLUE – Aromatizante Ambiental Spray",
+        nombre: " Detailing BLUE – Aromatizante Ambiental Spray",
         marca: "K78",
         categoria: "aromatizantes",
         precio: 0,
@@ -231,7 +231,7 @@ let productos = [
         categoria: "proteccion",
         precio: 0,
         disponibles: 1,
-        imagen: "combobrillo y protec.jpeg.jpeg",
+        imagen: "combo brillo y proteccion exterior.jpeg.jpeg",
         esCombo: true,
         descripcion: "Car Wax Cera Auto 600 ml + Wet Tire Shine 250 ml + Pack x2 Microfiber Applicator Pad + Pack x3 Paños de Microfibra Multiuso.",
         uso: "Kit exterior completo para lograr brillo profundo con cera carnauba, protección UV y cubiertas efecto mojado.",
