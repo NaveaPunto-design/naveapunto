@@ -37,6 +37,18 @@ let productos = [
         aplicacion: "Diluir según la superficie, aplicar con un paño o cepillo y retirar la suciedad."
     },
     {
+    id: 22,
+    nombre: "K78 Microfibra Super Soft (60 x 40 cm)",
+    marca: "K78",
+    categoria: "microfibras",
+    precio: 0,
+    disponibles: 0,
+    imagen: "microfibra.jpeg.jpeg",
+    descripcion: "Paño de microfibra Super Soft de 60 cm x 40 cm y alto gramaje, diseñado para el detallado automotor y superior a los paños y gamuzas tradicionales.",
+    uso: "Secado, lustrado y terminación dejando la superficie brillante y luminosa.",
+    aplicacion: "Pasar suavemente sobre la superficie limpia o húmeda y doblar a medida que se cargue de humedad o producto."
+},
+    {
         id: 4,
         nombre: "Silicona Aromatizada para interiores plásticos y alfombras",
         marca: "K78",
