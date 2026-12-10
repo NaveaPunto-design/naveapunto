@@ -189,7 +189,7 @@ let productos = [
         categoria: "interior",
         precio: 27000,
         disponibles: 2,
-        imagen: "combointeriorprem.jpeg.jpeg",
+        imagen: "COMBO INTERIOR NUEVO TT.jpeg.jpeg",
         esCombo: true,
         descripcion: "Limpia Interior + Silicona + Pad x2 poliespuma + Aromatizante atomizador.",
         uso: "Kit integral para la limpieza profunda, restauración de brillo, acondicionar plásticos y perfumar el vehículo.",
