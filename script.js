@@ -196,19 +196,7 @@ let productos = [
         uso: "Kit integral para la limpieza profunda, restauración de brillo, acondicionar plásticos y perfumar el vehículo.",
         aplicacion: "Limpiar con APC, aplicar la silicona con el pad y colocar el aromatizante."
     },
-    {
-        id: 13,
-        nombre: "Combo Brillo y Protección",
-        marca: "K78",
-        categoria: "proteccion",
-        precio: 10900,
-        disponibles: 2,
-        imagen: "cera.jpeg.jpeg",
-        esCombo: true,
-        descripcion: "Cera Autobrillo + Paño microfibra x3.",
-        uso: "Kit diseñado para lograr un acabado espejo profesional y una alta protección duradera sobre la carrocería.",
-        aplicacion: "Aplicar la cera por secciones y lustrar cuidadosamente utilizando los paños de microfibra."
-    },
+  
     {
         id: 14,
         nombre: "Combo Full Detailing",
