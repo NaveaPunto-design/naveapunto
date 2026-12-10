@@ -176,18 +176,6 @@ let productos = [
     // NUEVOS INGRESOS K78
     
     {
-        id: 16,
-        nombre: "K78 Microfiber Applicator Pad – Pack x2",
-        marca: "K78",
-        categoria: "accesorios",
-        precio: 0,
-        disponibles: 1,
-        imagen: "LIMPIAtapizadosPADx2.jpeg.jpeg",
-        descripcion: "Pack de 2 aplicadores de microfibra extra suave con núcleo de espuma para distribuir productos de manera uniforme y controlada.",
-        uso: "Aplicación segura de ceras, pulidores y acondicionadores sin rayar.",
-        aplicacion: "Colocar una pequeña cantidad de producto sobre el pad y esparcir en pasadas suaves y parejas."
-    },
-    {
         id: 17,
         nombre: "K78 Interior Cleaner – Limpiador de Interiores (600 ml)",
         marca: "K78",
