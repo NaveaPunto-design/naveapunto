@@ -1,4 +1,3 @@
-
 // LISTA DE PRODUCTOS Y COMBOS CON SUS FOTOS OFICIALES
 let productos = [
     {
@@ -603,8 +602,3 @@ actualizarCarrito();
 if (typeof AOS !== "undefined") {
     AOS.init({ duration: 800, once: true });
 }
-```[cite: 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
-
-### Dos detalles rápidos para revisar cuando lo pegues
-* **Nombres de imagen:** en los ítems `15` a `21` puse los nombres originales sin el `_2` (`limpiaTapizados.jpeg.jpeg`, `LIMPIAtapizadosPADx2.jpeg.jpeg`, `LimpiadorInteriores.jpeg.jpeg`, `SiliconaNEUMATICOS.jpeg.jpeg`, `AROMATIZANTE AMBIENTAL SPRAY.jpeg.jpeg`, `COMBO INTERIOR.jpeg.jpeg`, `combobrillo y protec.jpeg.jpeg`). Si en tu carpeta quedaron guardadas como `.jpeg_2.jpeg`, ajustá ese nombre en `imagen:` para que carguen bien en GitHub[cite: 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14].
-* **Precios y stock:** cuando definas los valores y cantidades reales de cada uno, cambiás `precio: 0` y `disponibles: 1` por los números finales y ya queda listo para vender[cite: 15].
