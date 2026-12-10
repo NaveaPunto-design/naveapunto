@@ -120,7 +120,44 @@ let productos = [
         uso: "Secado rápido y seguro de vidrios y carrocería.",
         aplicacion: "Deslizar suavemente sobre la superficie húmeda."
     },
-    // COMBOS OFICIALES CON FOTOS
+    // NUEVOS INGRESOS INDIVIDUALES K78
+    {
+        id: 17,
+        nombre: "Interior Cleaner – Limpiador de Interiores (600 ml)",
+        marca: "K78",
+        categoria: "interior",
+        precio: 0,
+        disponibles: 1,
+        imagen: "LimpiadorInteriores.jpeg.jpeg",
+        descripcion: "Limpiador líquido de pH neutro listo para usar en tableros, paneles, vidrios y superficies interiores sin dejar residuos.",
+        uso: "Limpieza instantánea y mantenimiento del habitáculo del vehículo.",
+        aplicacion: "Pulverizar sobre la superficie o un paño de microfibra limpio, repasar y secar con otro paño seco."
+    },
+    {
+        id: 18,
+        nombre: " Wet Tire Shine – Silicona Brillo para Neumáticos (250 ml)",
+        marca: "K78",
+        categoria: "proteccion",
+        precio: 0,
+        disponibles: 1,
+        imagen: "SiliconaNEUMATICOS.jpeg.jpeg",
+        descripcion: "Acondicionador a base de silicona para neumáticos y molduras que realza el color negro con efecto mojado y protección resistente al agua.",
+        uso: "Brillo húmedo y protección duradera para cubiertas y molduras exteriores.",
+        aplicacion: "Aplicar sobre el neumático limpio y seco con aplicador, distribuir parejo y dejar secar."
+    },
+    {
+        id: 19,
+        nombre: " Detailing BLUE – Aromatizante Ambiental Spray",
+        marca: "K78",
+        categoria: "aromatizantes",
+        precio: 0,
+        disponibles: 1,
+        imagen: "AROMATIZANTE AMBIENTAL SPRAY.jpeg.jpeg",
+        descripcion: "Aromatizante líquido con pulverizador para el interior del auto. Fragancias disponibles: Blue, Black, Boss, Cristóbal, Limón, One Billion, Phantom, Sauvage, Car 212, Etiqueta, Invicto, Patio, Vainilla y Cony.",
+        uso: "Perfumado duradero para tapizados, alfombras y techo del vehículo.",
+        aplicacion: "Pulverizar 2 o 3 disparos sobre alfombras de tela o debajo de los asientos."
+    },
+    // TODOS LOS COMBOS AL FINAL
     {
         id: 11,
         nombre: "Combo Exterior Básico",
@@ -172,44 +209,6 @@ let productos = [
         descripcion: "Incluye los 10 productos completos de la línea.",
         uso: "Mantenimiento profesional absoluto y cuidado integral de todo el vehículo de punta a punta.",
         aplicacion: "Combinar todos los artículos del kit según los requerimientos de lavado, interior y protección."
-    },
-    // NUEVOS INGRESOS K78
-    
-    {
-        id: 17,
-        nombre: "Interior Cleaner – Limpiador de Interiores (600 ml)",
-        marca: "K78",
-        categoria: "interior",
-        precio: 0,
-        disponibles: 1,
-        imagen: "LimpiadorInteriores.jpeg.jpeg",
-        descripcion: "Limpiador líquido de pH neutro listo para usar en tableros, paneles, vidrios y superficies interiores sin dejar residuos.",
-        uso: "Limpieza instantánea y mantenimiento del habitáculo del vehículo.",
-        aplicacion: "Pulverizar sobre la superficie o un paño de microfibra limpio, repasar y secar con otro paño seco."
-    },
-    {
-        id: 18,
-        nombre: " Wet Tire Shine – Silicona Brillo para Neumáticos (250 ml)",
-        marca: "K78",
-        categoria: "proteccion",
-        precio: 0,
-        disponibles: 1,
-        imagen: "SiliconaNEUMATICOS.jpeg.jpeg",
-        descripcion: "Acondicionador a base de silicona para neumáticos y molduras que realza el color negro con efecto mojado y protección resistente al agua.",
-        uso: "Brillo húmedo y protección duradera para cubiertas y molduras exteriores.",
-        aplicacion: "Aplicar sobre el neumático limpio y seco con aplicador, distribuir parejo y dejar secar."
-    },
-    {
-        id: 19,
-        nombre: " Detailing BLUE – Aromatizante Ambiental Spray",
-        marca: "K78",
-        categoria: "aromatizantes",
-        precio: 0,
-        disponibles: 1,
-        imagen: "AROMATIZANTE AMBIENTAL SPRAY.jpeg.jpeg",
-        descripcion: "Aromatizante líquido con pulverizador para el interior del auto. Fragancias disponibles: Blue, Black, Boss, Cristóbal, Limón, One Billion, Phantom, Sauvage, Car 212, Etiqueta, Invicto, Patio, Vainilla y Cony.",
-        uso: "Perfumado duradero para tapizados, alfombras y techo del vehículo.",
-        aplicacion: "Pulverizar 2 o 3 disparos sobre alfombras de tela o debajo de los asientos."
     },
     {
         id: 20,
@@ -333,18 +332,20 @@ if (buscador) {
 function filtrarProductos() {
     const textoBuscado = buscador ? buscador.value.toLowerCase().trim() : "";
 
-    const filtrados = productos.filter((p) => {
-        const coincideCategoria =
-            categoriaActual === "todos" ||
-            (p.categoria && p.categoria.toLowerCase() === categoriaActual.toLowerCase());
+    const filtrados = productos
+        .filter((p) => {
+            const coincideCategoria =
+                categoriaActual === "todos" ||
+                (p.categoria && p.categoria.toLowerCase() === categoriaActual.toLowerCase());
 
-        const coincideTexto =
-            p.nombre.toLowerCase().includes(textoBuscado) ||
-            (p.marca && p.marca.toLowerCase().includes(textoBuscado)) ||
-            (p.descripcion && p.descripcion.toLowerCase().includes(textoBuscado));
+            const coincideTexto =
+                p.nombre.toLowerCase().includes(textoBuscado) ||
+                (p.marca && p.marca.toLowerCase().includes(textoBuscado)) ||
+                (p.descripcion && p.descripcion.toLowerCase().includes(textoBuscado));
 
-        return coincideCategoria && coincideTexto;
-    });
+            return coincideCategoria && coincideTexto;
+        })
+        .sort((a, b) => Number(Boolean(a.esCombo)) - Number(Boolean(b.esCombo)));
 
     mostrarProductos(filtrados);
 }
