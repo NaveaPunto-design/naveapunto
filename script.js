@@ -213,7 +213,7 @@ let productos = [
     },
     {
         id: 20,
-        nombre: "Combo Interior K78",
+        nombre: "Combo Interior",
         marca: "K78",
         categoria: "interior",
         precio: 0,
@@ -226,7 +226,7 @@ let productos = [
     },
     {
         id: 21,
-        nombre: "Combo Brillo y Protección K78",
+        nombre: "Combo Brillo y Protección",
         marca: "K78",
         categoria: "proteccion",
         precio: 0,
