@@ -30,7 +30,7 @@ let productos = [
         marca: "K78",
         categoria: "limpieza",
         precio: 7500,
-        disponibles: 4,
+        disponibles: 3,
         imagen: "limpiadornaranja.jpeg.jpeg",
         descripcion: "Limpiador para eliminar suciedad y grasa de plásticos, alfombras y otras superficies compatibles.",
         uso: "Limpieza profunda de interiores, paneles y llantas.",
