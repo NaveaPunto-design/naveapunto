@@ -66,7 +66,7 @@ let productos = [
         marca: "K78",
         categoria: "accesorios",
         precio: 6500,
-        disponibles: 5,
+        disponibles: 2,
         imagen: "esponjamicrofibraindividual.jpeg.jpeg",
         descripcion: "Esponja de microfibra de doble acción para un lavado seguro sin rayas.",
         uso: "Lavado general y remoción de suciedad.",
