@@ -214,7 +214,7 @@ let productos = [
         marca: "K78",
         categoria: "proteccion",
         precio: 103000,
-        disponibles: 2,
+        disponibles: 1,
         imagen: "ultimototal.jpeg.jpeg",
         esCombo: true,
         descripcion: "Incluye todos los productos de la línea.",
