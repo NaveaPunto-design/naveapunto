@@ -162,7 +162,7 @@ let productos = [
         marca: "K78",
         categoria: "aromatizantes",
         precio: 3500,
-        disponibles: 11,
+        disponibles: 10,
         imagen: "AROMATIZANTE AMBIENTAL SPRAY.jpeg.jpeg",
         descripcion: "Aromatizante líquido con pulverizador para el interior del auto. Fragancias disponibles: Blue, Black, Boss, Cristóbal, Limón, One Billion, Phantom, Sauvage, Car 212, Etiqueta, Invicto, Patio, Vainilla y Cony.",
         uso: "Perfumado duradero para tapizados, alfombras y techo del vehículo.",
